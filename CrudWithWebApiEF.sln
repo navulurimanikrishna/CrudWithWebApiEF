@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35728.132
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrudWithWebApiEF", "CrudWithWebApiEF.csproj", "{1CEDB2FB-5DFE-4F14-85D9-8814DA704600}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsumeWebApiEF", "..\ConsumeWebApiEF\ConsumeWebApiEF.csproj", "{0E84602B-3C9B-49C1-AD76-696AF6A3EF23}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1CEDB2FB-5DFE-4F14-85D9-8814DA704600}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CEDB2FB-5DFE-4F14-85D9-8814DA704600}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CEDB2FB-5DFE-4F14-85D9-8814DA704600}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CEDB2FB-5DFE-4F14-85D9-8814DA704600}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E84602B-3C9B-49C1-AD76-696AF6A3EF23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E84602B-3C9B-49C1-AD76-696AF6A3EF23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E84602B-3C9B-49C1-AD76-696AF6A3EF23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E84602B-3C9B-49C1-AD76-696AF6A3EF23}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBE09FCD-BF42-43AC-BCB9-42EF50DE9C2F}
+	EndGlobalSection
+EndGlobal
